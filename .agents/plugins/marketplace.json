@@ -1,0 +1,16 @@
+{
+	"name": "conventional-commits-ai-plugin",
+	"interface": {
+		"displayName": "conventional-commits-ai-plugin",
+		"shortDescription": "Hold a commit message to Conventional Commits."
+	},
+	"plugins": [
+		{
+			"name": "conventional-commits-ai-plugin",
+			"source": {
+				"source": "local",
+				"path": "./distributions/codex"
+			}
+		}
+	]
+}

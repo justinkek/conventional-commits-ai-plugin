@@ -1,0 +1,10 @@
+{
+	"name": "conventional-commits-ai-plugin",
+	"version": "0.1.0",
+	"description": "Hold a commit message to Conventional Commits.",
+	"hooks": "./hooks/hooks.json",
+	"interface": {
+		"displayName": null,
+		"shortDescription": "Hold a commit message to Conventional Commits."
+	}
+}

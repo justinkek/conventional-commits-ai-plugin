@@ -1,0 +1,15 @@
+{
+	"name": "conventional-commits-ai-plugin",
+	"description": "Hold a commit message to Conventional Commits.",
+	"owner": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"plugins": [
+		{
+			"name": "conventional-commits-ai-plugin",
+			"source": "./distributions/claude",
+			"description": "Hold a commit message to Conventional Commits."
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	"name": "conventional-commits-ai-plugin",
+	"version": "0.1.0",
+	"description": "Hold a commit message to Conventional Commits.",
+	"author": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"license": "MIT",
+	"repository": "justinkek/conventional-commits-ai-plugin",
+	"ai-plugin-sdk": {
+		"version": "0.15.1"
+	},
+	"ships": [
+		"rules"
+	],
+	"hooks": {
+		"session_start": [
+			"load-rules.sh"
+		],
+		"before_tool": [
+			{
+				"script": "guard-commit-messages.sh",
+				"on": ["bash(git commit *)"]
+			}
+		]
+	},
+	"settings": {
+		"SUBJECT_CEILING": {
+			"kind": "count",
+			"default": "72",
+			"says": "the most characters a subject line may hold"
+		},
+		"EXTRA_TYPES": {
+			"kind": "text",
+			"default": "",
+			"says": "further types this project allows, separated by colons"
+		}
+	}
+}

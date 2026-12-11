@@ -1,0 +1,19 @@
+{
+	"name": "conventional-commits-ai-plugin",
+	"version": "0.1.0",
+	"description": "Hold a commit message to Conventional Commits.",
+	"displayName": "conventional-commits-ai-plugin",
+	"author": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"license": "MIT",
+	"pi": {
+		"extensions": [
+			"./distributions/pi/src/index.ts"
+		],
+		"skills": [
+			"./distributions/pi/skills"
+		]
+	}
+}
